@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://shopsphere-olive-six.vercel.app/">🌐 Live Demo</a> •
+  <a href="https://shopsphere-chi-rust.vercel.app/">🌐 Live Demo</a> •
   <a href="https://github.com/shanucs27/Shopsphere">💻 GitHub Repository</a>
 </p>
 
@@ -19,9 +19,9 @@
 
 **ShopSphere** is a modern e-commerce frontend application designed to deliver a smooth and intuitive online shopping experience.
 
-The platform allows users to explore products, search for specific items, filter products by category, sort listings, and manage their shopping cart with real-time quantity and price updates.
+Users can explore products, search for specific items, filter products by category, sort listings, and manage their shopping cart with automatic quantity and price updates.
 
-Built using React 18, TypeScript, Vite, Tailwind CSS v4, and Zustand, the application focuses on reusable components, efficient state management, responsive design, and a clean user experience.
+Built using React, TypeScript, Vite, Tailwind CSS, and Zustand, the application focuses on reusable components, efficient state management, responsive design, and a clean user experience.
 
 ## ✨ Key Features
 
@@ -46,12 +46,12 @@ Built using React 18, TypeScript, Vite, Tailwind CSS v4, and Zustand, the applic
 
 ### 📱 Responsive User Interface
 - Modern and clean shopping interface.
-- Responsive product grid supporting 1–4 columns.
+- Responsive product grid.
 - Mobile-friendly layouts.
 - Dark mode support using system color preferences.
 
 ### ⚡ Performance & Code Quality
-- React reusable components.
+- Reusable React components.
 - TypeScript strict-mode support.
 - Centralized state management with Zustand.
 - Efficient rendering through memoized calculations.
@@ -63,13 +63,13 @@ Built using React 18, TypeScript, Vite, Tailwind CSS v4, and Zustand, the applic
   <img src="public/screenshot.png" alt="ShopSphere E-Commerce Dashboard" width="100%">
 </p>
 
-*Replace `public/screenshot.png` with your actual screenshot path.*
+*Replace the screenshot path with your actual screenshot filename.*
 
 ## 🛠️ Technology Stack
 
 | Category | Technologies |
 |---|---|
-| Frontend | React 18 |
+| Frontend | React |
 | Language | TypeScript |
 | Build Tool | Vite |
 | Styling | Tailwind CSS v4 |
@@ -88,7 +88,7 @@ Shopsphere/
 │
 ├── src/
 │   ├── components/
-│   ├── ...
+│   └── ...
 │
 ├── index.html
 ├── package.json
@@ -98,11 +98,7 @@ Shopsphere/
 └── README.md
 ```
 
-*Simplified project structure. Refer to the repository for the complete source-code organization.*
-
 ## ⚙️ Installation & Setup
-
-Follow these steps to run ShopSphere locally.
 
 ### 1. Clone the Repository
 
@@ -130,15 +126,11 @@ npm run dev
 
 ### 5. Open the Application
 
-Visit the local development URL displayed in your terminal, usually:
-
 ```text
 http://localhost:5173
 ```
 
 ## 🏗️ Build for Production
-
-To generate an optimized production build:
 
 ```bash
 npm run build
@@ -152,22 +144,22 @@ npm run preview
 
 ## 🌐 Live Deployment
 
-The application is deployed on Vercel.
+**Live Application:** https://shopsphere-chi-rust.vercel.app/
 
-**Live Application:** https://shopsphere-olive-six.vercel.app/
+Deployed using Vercel.
 
 ## 🎯 Learning Outcomes
 
 Through this project, I strengthened my understanding of:
 
-- Building scalable frontend applications using React.
+- Building frontend applications using React.
 - Writing type-safe applications with TypeScript.
-- Managing global application state using Zustand.
-- Integrating REST APIs into frontend applications.
+- Managing global state using Zustand.
+- Integrating REST APIs.
 - Implementing persistent shopping cart functionality.
 - Creating responsive layouts using Tailwind CSS.
 - Improving frontend performance with memoization.
-- Deploying production-ready applications using Vercel.
+- Deploying applications using Vercel.
 
 ## 🔮 Future Enhancements
 
@@ -187,8 +179,8 @@ B.Tech CSE — Data Science & Big Data
 
 - GitHub: [@shanucs27](https://github.com/shanucs27)
 - Portfolio: [Personal Portfolio](https://shanu-kumar-portfolio.vercel.app/)
-- Project: [ShopSphere Repository](https://github.com/shanucs27/Shopsphere)
-- Live Demo: [ShopSphere](https://shopsphere-olive-six.vercel.app/)
+- Project Repository: [ShopSphere](https://github.com/shanucs27/Shopsphere)
+- Live Demo: [Explore ShopSphere](https://shopsphere-chi-rust.vercel.app/)
 
 ---
 
